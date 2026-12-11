@@ -9,9 +9,9 @@
 ### Glad to see you here! 
 <img align="right" width="100" alt="" src="assets/rzp.gif" />
 
-Frontend skilled developer👨🏻‍💻 from India having experience in developing range of web applications and specialization in creating the user interface and user experience of websites. I'm a passionate learner who's always willing to learn and work across technologies💡. I love to explore new technologies and leverage them to solve real-life problems ✨. I'm deep into Web 🕸️ Development.
-
-If you have opportunity where I can contribute and help your organization to grow. Let's connect 🚀
+Results-oriented Full Stack Developer 👨🏻‍💻 experienced in building dynamic, user-focused web applications from frontend to backend. Proficient in React and Next.js on the frontend, and Node.js, Express, MongoDB and Supabase on the backend, with a strong track record of developing scalable, AI-powered platforms ✨. Skilled in leading teams and collaborating cross-functionally to deliver innovative 💡 solutions that enhance user experiences and drive business growth.
+ 
+If you have an opportunity where I can contribute and help your organization grow, let's connect 🚀
 
 Joined Github 5 years ago.
 
